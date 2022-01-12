@@ -1,1 +1,4 @@
-Welcome to the the-startup-fdnd-skc wiki!
+welkom bij FDND Studiekeuze Check
+💌 Debriefing
+👀Analyse
+🎨 Ontwerp
