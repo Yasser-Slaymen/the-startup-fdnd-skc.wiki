@@ -1,6 +1,6 @@
 welkom bij FDND Studiekeuze Check 
 
-* 💌 Debriefing 
+* [💌 Debriefing](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/Debriefing)
 
 * 👀Analyse
 
