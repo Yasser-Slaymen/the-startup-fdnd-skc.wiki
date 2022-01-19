@@ -8,4 +8,4 @@ Eerst had ik de website van Coding the FDND bekeken.
 * Visuele uileggen
 * anmatie
 2. dan heb ik idee wat ik ga bouwen
-### IK heb inspiratie over Design van charley
+### IK heb inspiratie over Design van charley gekreegt
