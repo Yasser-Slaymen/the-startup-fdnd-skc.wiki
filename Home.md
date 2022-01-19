@@ -2,6 +2,6 @@
 
 * [💌 Debriefing](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/Debriefing)
 
-* [👀Analyse](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/_new)
+* [👀Analyse](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/Analyse)
 
 * 🎨 Ontwerp
