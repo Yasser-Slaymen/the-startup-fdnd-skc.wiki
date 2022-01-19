@@ -1,7 +1,7 @@
-welkom bij FDND Studiekeuze Check 
+[Analyse](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/_new)welkom bij FDND Studiekeuze Check 
 
 * [💌 Debriefing](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/Debriefing)
 
-* 👀Analyse
+* [👀Analyse](https://github.com/Yasser-Slaymen/the-startup-fdnd-skc/wiki/_new)
 
 * 🎨 Ontwerp
