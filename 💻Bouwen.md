@@ -12,3 +12,5 @@ Voordat ik begonnen was met programmeren heb ik wat code conventions voor mezelf
 * Gebruik betekenisvolle namen.
 * Geen imports gebruiken.
 * Vermijden van het specificeren van eenheden voor nulwaarden, bijv. margin: 0; in plaats van margin: 0px;.
+### JS
+* Het gebruikt van onderdeel studenten werk  om te laten zien door founction (window.open) 
